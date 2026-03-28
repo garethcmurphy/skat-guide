@@ -1,0 +1,77 @@
+.deduction-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-left: 4px solid var(--card-color, #3b82f6);
+  border-radius: 12px;
+  padding: 1.25rem;
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+  transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
+  color: inherit;
+}
+
+.deduction-card.hovered {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  border-left-width: 6px;
+}
+
+.card-icon {
+  font-size: 2rem;
+  flex-shrink: 0;
+  width: 2.5rem;
+  text-align: center;
+}
+
+.card-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.card-badge {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 999px;
+  margin-bottom: 0.4rem;
+}
+
+.card-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #f1f5f9;
+  margin: 0 0 0.15rem;
+}
+
+.card-name-en {
+  font-size: 0.8rem;
+  color: #94a3b8;
+  margin: 0 0 0.5rem;
+}
+
+.card-summary {
+  font-size: 0.88rem;
+  color: #cbd5e1;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.card-arrow {
+  color: #64748b;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+  align-self: center;
+  transition: color 0.15s;
+}
+
+.deduction-card.hovered .card-arrow {
+  color: var(--card-color, #3b82f6);
+}
